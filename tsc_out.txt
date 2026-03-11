@@ -1,0 +1,8 @@
+﻿src/modules/crm/services/leads.service.ts(44,15): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "exact" | "planned" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "leads", never, "POST">', gave the following error.
+    Argument of type 'CreateLeadDTO' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "exact" | "planned" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "leads", never, "POST">', gave the following error.
+    Argument of type 'CreateLeadDTO' is not assignable to parameter of type 'never[]'.
+      Type 'CreateLeadDTO' is missing the following properties from type 'never[]': length, pop, push, concat, and 35 more.
+src/modules/crm/services/leads.service.ts(54,15): error TS2345: Argument of type '{ id?: string | undefined; nome?: string | undefined; empresa?: string | null | undefined; email?: string | undefined; telefone?: string | null | undefined; canal_origem?: "indicacao" | ... 6 more ... | undefined; ... 4 more ...; deletado_em?: string | ... 1 more ... | undefined; }' is not assignable to parameter of type 'never'.
+src/modules/crm/services/leads.service.ts(69,15): error TS2345: Argument of type '{ deletado_em: string; }' is not assignable to parameter of type 'never'.
